@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Deep-dive guide on preventing kidney disease naturally with evidence-based tips, kidney-friendly foods, recipes and lifestyle habits.">
+    <meta name="keywords" content="kidney health, prevent kidney disease, kidney-friendly foods, renal diet, hydration, diabetes, hypertension">
+    <meta name="author" content="KidneyCare Team">
+    <title>Kidney Shield – Prevent Kidney Disease Naturally</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        :root{
+            --primary:#0066cc;
+            --accent:#00c897;
+            --bg:#f4f7fa;
+            --text:#222;
+            --light:#fff;
+            --radius:8px;
+        }
+        *{box-sizing:border-box;margin:0;padding:0;font-family:'Inter',sans-serif;}
+        body{background:var(--bg);color:var(--text);line-height:1.6;}
+        header{background:var(--primary);color:var(--light);padding:1rem 1rem 0;}
+        nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+        .brand{font-size:1.4rem;font-weight:600}
+        .nav-links{list-style:none;display:flex;gap:1rem}
+        .nav-links a{color:var(--light);text-decoration:none;padding:.4rem .6rem;border-radius:var(--radius);transition:.3s}
+        .nav-links a:hover{background:rgba(255,255,255,.2)}
+        .hamburger{display:none;font-size:1.5rem;cursor:pointer}
+        main{max-width:1000px;margin:2rem auto;padding:0 1rem}
+        section{margin-bottom:2.5rem}
+        h2{margin-bottom:.7rem;color:var(--primary)}
+        p{margin-bottom:.8rem}
+        ul{margin-left:1.2rem}
+        .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
+        .card{background:var(--light);border-radius:var(--radius);overflow:hidden;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+        .card img{width:100%;height:160px;object-fit:cover}
+        .card-body{padding:.8rem}
+        .card-body h4{margin-bottom:.3rem;color:var(--accent)}
+        .interactive-tip{background:var(--accent);color:var(--light);padding:.8rem 1rem;border-radius:var(--radius);cursor:pointer;margin-top:.5rem;display:inline-block}
+        .interactive-tip:hover{filter:brightness(1.1)}
+        footer{background:#003366;color:var(--light);text-align:center;padding:1rem .5rem;margin-top:2rem;font-size:.9rem}
+        @media(max-width:700px){
+            .nav-links{flex-direction:column;display:none;width:100%;margin-top:.5rem}
+            .nav-links.show{display:flex}
+            .hamburger{display:block}
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="brand">Kidney Shield</div>
+            <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#tips">Tips</a></li>
+                <li><a href="#foods">Foods</a></li>
+                <li><a href="#recipes">Recipes</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="overview">
+            <h2>Understanding Kidney Disease &amp; Why Prevention Matters</h2>
+            <p>Your kidneys silently filter ~200 liters of blood daily, removing waste, balancing electrolytes, and regulating blood pressure. Chronic Kidney Disease (CKD) often progresses without symptoms until 90% of function is lost. The good news: up to <strong>two-thirds of CKD cases</strong> are preventable through early lifestyle changes.</p>
+            <p>Key risk drivers include <em>uncontrolled diabetes</em>, <em>hypertension</em>, <em>obesity</em>, and <em>recurrent dehydration</em>. By addressing these upstream factors and leveraging kidney-protective foods, you can dramatically cut risk.</p>
+        </section>
+
+        <section id="tips">
+            <h2>Evidence-Based Tips to Shield Your Kidneys</h2>
+            <ul>
+                <li><strong>Control Blood Sugar:</strong> Keep HbA1c &lt;7%. High glucose damages glomeruli over time.</li>
+                <li><strong>Normalize Blood Pressure:</strong> Aim &lt;130/80 mmHg. Use DASH-style eating patterns rich in potassium &amp; magnesium.</li>
+                <li><strong>Hydrate Smartly:</strong> 2-3 L water/day (adjust for activity &amp; climate). Pale-yellow urine is a simple gauge.</li>
+                <li><strong>Limit NSAIDs:</strong> Frequent ibuprofen/naproxen can reduce renal blood flow. Opt for acetaminophen when safe.</li>
+                <li><strong>Quit Smoking:</strong> Smoking doubles CKD risk by damaging vessels &amp; raising albuminuria.</li>
+                <li><strong>Move Daily:</strong> 30 min brisk walking lowers inflammation and improves insulin sensitivity.</li>
+                <li><strong>Watch Protein Source &amp; Quantity:</strong> Moderate plant-based protein (0.8 g/kg) is less acidogenic than excess red meat.</li>
+            </ul>
+            <div class="interactive-tip" onclick="toggleInfo(this)">
+                Click for a quick hydration calculator ⬇
+                <span style="display:none;">
+                    Formula: Weight(kg) × 35 ml = daily ml. Example 70 kg → 2450 ml ≈ 10 cups.
+                </span>
+            </div>
+        </section>
+
+        <section id="foods">
+            <h2>Top Kidney-Friendly Foods &amp; How They Work</h2>
+            <div class="grid">
+                <!-- Blueberries -->
+                <div class="card">
+                    <img src="https://i.pinimg.com/1200x/d3/4f/41/d34f41b5658183145d636c05c09b5067.jpg" alt="Fresh blueberries">
+                    <div class="card-body">
+                        <h4>Blueberries</h4>
+                        <p>Rich in anthocyanins that reduce oxidative stress and inflammation in renal tissue.</p>
+                    </div>
+                </div>
+
+                <!-- Red Bell Pepper -->
+                <div class="card">
+                    <img src="https://i.pinimg.com/1200x/b2/7a/1e/b27a1edb5ab32eb9b1e600982d9449ae.jpg" alt="Red bell peppers">
+                    <div class="card-body">
+                        <h4>Red Bell Pepper</h4>
+                        <p>Low potassium, high vitamin C &amp; lycopene; helps neutralize free radicals.</p>
+                    </div>
+                </div>
+
+                <!-- Cauliflower -->
+                <div class="card">
+                    <img src="https://i.pinimg.com/736x/55/f7/ce/55f7ceffa950bcf89a109d79681c522e.jpg" alt="Cauliflower florets">
+                    <div class="card-body">
+                        <h4>Cauliflower</h4>
+                        <p>Provides indoles that support liver detox pathways, easing kidney load.</p>
+                    </div>
+                </div>
+
+                <!-- Garlic -->
+                <div class="card">
+                    <img src="https://i.pinimg.com/736x/b6/4a/fa/b64afa14c14ff7ccabd9f3f2e0771acf.jpg" alt="Garlic bulbs">
+                    <div class="card-body">
+                        <h4>Garlic</h4>
+                        <p>Allicin lowers blood pressure &amp; LDL, both risk factors for CKD.</p>
+                    </div>
+                </div>
+
+                <!-- Cabbage -->
+                <div class="card">
+                    <img src="https://i.pinimg.com/1200x/8e/2b/8a/8e2b8a8e1ae937e8a6f5d864dfd6cc2e.jpg" alt="Green cabbage">
+                    <div class="card-body">
+                        <h4>Cabbage</h4>
+                        <p>Cruciferous veggie packed with phytochemicals that reduce kidney inflammation.</p>
+                    </div>
+                </div>
+
+                <!-- Apples -->
+                <div class="card">
+                    <img src="https://i.pinimg.com/736x/17/54/34/1754347e8b86876cee1af5cc056a4f89.jpg" alt="Red apples">
+                    <div class="card-body">
+                        <h4>Apples</h4>
+                        <p>Soluble fiber (pectin) lowers cholesterol &amp; stabilizes blood sugar.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="recipes">
+            <h2>Quick Kidney-Smart Recipe Ideas</h2>
+            <ul>
+                <li><strong>Blueberry-Cauliflower Smoothie:</strong> Blend ½ cup blueberries, ½ cup steamed cauliflower, 1 cup unsweetened almond milk, 1 tsp flaxseed.</li>
+                <li><strong>Garlic-Roasted Cauliflower &amp; Bell Pepper:</strong> Toss florets &amp; sliced peppers with minced garlic &amp; olive oil; bake 20 min at 200 °C.</li>
+                <li><strong>Cabbage &amp; Apple Slaw:</strong> Shred cabbage, julienne apple, add lemon juice &amp; fresh mint for a refreshing side.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        © 2026 Kidney Shield | Educational content – consult your nephrologist for personalized advice.
+    </footer>
+
+    <script>
+        // Responsive nav toggle
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('nav-links');
+        hamburger.addEventListener('click', () => navLinks.classList.toggle('show'));
+
+        // Interactive tip expand/collapse
+        function toggleInfo(el){
+            const span = el.querySelector('span');
+            span.style.display = span.style.display === 'none' ? 'inline' : 'none';
+        }
+    </script>
+</body>
+</html>
